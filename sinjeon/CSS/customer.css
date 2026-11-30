@@ -1,3 +1,10 @@
+/* 고객센터 페이지 배경은 흰색으로 통일 */
+.customer-page { background: #ffffff; }
+.customer-page main,
+.customer-page-head,
+.customer-category-nav,
+.customer-content { background: #ffffff; }
+
 /* 고객센터 서브페이지 */
 .customer-page main { padding-top: 80px; }
 .customer-page-head { padding: 48px 0 36px; background: #fff; }
