@@ -784,6 +784,23 @@ button { font-family: inherit; }
 
 /* 모바일 */
 @media (max-width: 700px) {
+    /* 모바일에서는 영상 전체가 보이도록 원본 비율 유지 */
+    .hero-sec {
+        height: auto;
+    }
+
+    .hero-sec .visual {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+    }
+
+    .hero-video {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        object-position: center;
+    }
     .site-header .header-inner {
         width: 100%;
         max-width: 100%;
@@ -870,8 +887,6 @@ button { font-family: inherit; }
     .site-header nav { max-width: calc(100% - 82px); }
     .site-header .gnb { gap: 10px; }
     .site-header .gnb-trigger { font-size: 14px; }
-    .hero-sec { height: 100dvh; }
-    .hero-sec .visual { height: 100%; min-height: 0; }
     .menu-tab, .news-tab { font-size: 13px; }
     .news-heading { align-items: flex-start; flex-direction: column; }
 }
