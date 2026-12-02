@@ -205,8 +205,8 @@ button { font-family: inherit; }
 .hero-video {
     display: block;
     width: 100%;
-    height: auto;
-    object-fit: contain;
+    height: 100dvh;
+    object-fit: cover;
     object-position: center;
 }
 
